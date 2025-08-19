@@ -1,0 +1,8 @@
+name: Xiaomi Air Purifier MQTT V3
+packageKey: xiaomi_airpurifier_mqtt_v3
+description: MQTT Bridge for Xiaomi Air Purifier 3H via Home Assistant
+permissions:
+  lan: {}
+  discovery: {}
+profiles:
+  - xiaomiAirPurifier

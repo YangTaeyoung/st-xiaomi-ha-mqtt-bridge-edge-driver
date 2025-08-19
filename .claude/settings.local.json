@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(smartthings edge:drivers:package:*)",
+      "Bash(smartthings edge:drivers:installed:*)",
+      "Bash(smartthings edge:drivers:uninstall:*)",
+      "Bash(smartthings edge:drivers:install:*)",
+      "Bash(smartthings edge:drivers:logcat:*)",
+      "Bash(smartthings edge:channels:drivers:*)",
+      "Bash(smartthings edge:drivers:publish:*)",
+      "Bash(smartthings edge:channels:assign:*)",
+      "Bash(smartthings devices:delete:*)",
+      "Bash(smartthings edge:channels:list:*)",
+      "Bash(smartthings edge:channels:*)",
+      "Bash(smartthings:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
